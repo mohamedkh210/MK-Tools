@@ -1,2 +1,49 @@
-# MK-Tools
-MK Tools — Electrical BIM &amp; CAD Automation Suite for Revit 2021-2026 &amp; AutoCAD (SLD Generator, Tags Wizard, Fire Alarm &amp; Lighting LISP)
+# MK Tools — Electrical BIM & CAD Automation Suite
+
+A production-ready suite of **Autodesk Revit (2021–2026)** C# add-ins and **AutoCAD** AutoLISP electrical automation tools built by **Muhammed Khalid Abd Elrasoul** (Electrical BIM Engineer).
+
+[![Latest Release](https://img.shields.io/github/v/release/mohamedkh210/MK-Tools?style=for-the-badge&color=10B981)](https://github.com/mohamedkh210/MK-Tools/releases/latest)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Site-22D3EE?style=for-the-badge)](https://mohamedkh210.github.io/muhammed-khalid-portfolio/)
+
+---
+
+## Included Tools (4 Tools)
+
+### 1. MK Electrical SLD Generator *(Revit 2021–2026)*
+Automated **Modeless** Single Line Diagram generator drafting Consultant Upper SLD Standard views in one click:
+- Reads electrical panels, circuits, breakers, and loads directly from Revit
+- Includes Digital Power Meter (MFM + 3xCTs + Fuses), SPD Type 2, and Phase Indicating Lamps (L1/L2/L3)
+- Smart circuit merging, editable IEC cable specs (1X3CX2.5sqmm to 2X4CX240sqmm), dummy/spare loads
+- 100% native editable Revit Drafting View (1:20) + 1-click **DWG & PDF Export**
+
+### 2. MK Tags Wizard *(Revit 2021–2026)*
+Real-time **Modeless** Tag Alignment & Leader Organizer across Plans, Elevations, Sections (incl. rotated/sawtooth), and Locked 3D Views:
+- True visual head-bound compensation for custom tag families (zero leader kinks)
+- Live Offset, Gap, and Angle sliders with Vertical/Horizontal modes and Dark/Light UI
+- Exact 2D segment-intersection uncrossing solver (Leaders Not Intersected) + Multi-Leader support
+
+### 3. MK Fire Alarm CAD *(AutoCAD AutoLISP + DCL)*
+Interactive DCL-driven AutoCAD routine (irealarm.lsp / irealarm.dcl) for rapid fire alarm device placement and layout automation.
+
+### 4. MK LightPlan CAD *(AutoCAD AutoLISP + DCL)*
+Interactive DCL-driven AutoCAD routine (lightplan.lsp / lightplan.dcl) for lighting plan layout and drafting automation.
+
+---
+
+## Quick Installation
+
+### Revit Add-ins (MK-Tools-Revit-v1.0.0.zip)
+1. Go to [**Releases → v1.0.0**](https://github.com/mohamedkh210/MK-Tools/releases/latest) and download **MK-Tools-Revit-v1.0.0.zip**.
+2. Close Autodesk Revit, unzip the folder, and double-click **Install.bat**.
+3. Open Revit → **Add-Ins** tab → **MK Add-ins** panel (**Single Line Diagram** & **Tags Wizard**).
+
+### AutoCAD LISP Tools (MK-CAD-Tools-v1.0.0.zip)
+1. Download **MK-CAD-Tools-v1.0.0.zip** from [**Releases**](https://github.com/mohamedkh210/MK-Tools/releases/latest) and extract all 4 files into one folder.
+2. Add the folder to AutoCAD *Options → Files → Support File Search Path*, then run APPLOAD.
+
+---
+
+## Author
+**Muhammed Khalid Abd Elrasoul** — Electrical BIM Engineer  
+- Portfolio: https://mohamedkh210.github.io/muhammed-khalid-portfolio/
+- Email: mohamedkhaledabdelrasoul@gmail.com
