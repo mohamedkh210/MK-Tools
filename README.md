@@ -7,7 +7,7 @@ A production-ready suite of **Autodesk Revit (2021–2026)** C# add-ins and **Au
 
 ---
 
-## Included Tools (4 Tools)
+## Included Tools (5 Tools)
 
 ### 1. MK Electrical SLD Generator *(Revit 2021–2026)*
 Automated **Modeless** Single Line Diagram generator drafting Consultant Upper SLD Standard views in one click:
@@ -22,24 +22,32 @@ Real-time **Modeless** Tag Alignment & Leader Organizer across Plans, Elevations
 - Live Offset, Gap, and Angle sliders with Vertical/Horizontal modes and Dark/Light UI
 - Exact 2D segment-intersection uncrossing solver (Leaders Not Intersected) + Multi-Leader support
 
-### 3. MK Fire Alarm CAD *(AutoCAD AutoLISP + DCL)*
-Interactive DCL-driven AutoCAD routine (irealarm.lsp / irealarm.dcl) for rapid fire alarm device placement and layout automation.
+### 3. MK Tray Draw *(Revit 2021–2026)*
+Modeless **3D Cable Tray Routing**, Parallel Multi-Layer, Automated Supports & Obstacle Bypass add-in:
+- Draw complete cable tray runs directly in 3D views with live ViewCube-synced work planes (`TOP`, `BOTTOM`, `FRONT`, `BACK`, `LEFT`, `RIGHT`, `ISO`)
+- Host & linked model depth modes (`On my click`, `Middle of the room`, `Off the wall`, `In line with`)
+- Parallel & multi-layer runs (`Beside`, `Over`, `Under`) with configurable clear gap and Tab-select support
+- Multi-tier parametric trapeze supports with C-channel struts, M12 threaded rods, clamping nuts & overhead slab raycasting
+- 3-point obstacle bypass (`45°` or `90°`), wall-mounted routing, drops, auto-join, and Service Type colour coding
 
-### 4. MK LightPlan CAD *(AutoCAD AutoLISP + DCL)*
-Interactive DCL-driven AutoCAD routine (lightplan.lsp / lightplan.dcl) for lighting plan layout and drafting automation.
+### 4. MK Fire Alarm CAD *(AutoCAD AutoLISP + DCL)*
+Interactive DCL-driven AutoCAD routine (`firealarm.lsp` / `firealarm.dcl`) for rapid fire alarm device placement and layout automation.
+
+### 5. MK LightPlan CAD *(AutoCAD AutoLISP + DCL)*
+Interactive DCL-driven AutoCAD routine (`lightplan.lsp` / `lightplan.dcl`) for lighting plan layout and drafting automation.
 
 ---
 
 ## Quick Installation
 
-### Revit Add-ins (MK-Tools-Revit-v1.0.0.zip)
-1. Go to [**Releases → v1.0.0**](https://github.com/mohamedkh210/MK-Tools/releases/latest) and download **MK-Tools-Revit-v1.0.0.zip**.
+### Revit Add-ins (`MK-Tools-Revit-v1.1.0.zip`)
+1. Go to [**Releases → v1.1.0**](https://github.com/mohamedkh210/MK-Tools/releases/latest) and download **MK-Tools-Revit-v1.1.0.zip**.
 2. Close Autodesk Revit, unzip the folder, and double-click **Install.bat**.
-3. Open Revit → **Add-Ins** tab → **MK Add-ins** panel (**Single Line Diagram** & **Tags Wizard**).
+3. Open Revit → **Add-Ins** tab → **MK Add-ins** panel (**Single Line Diagram**, **Tags Wizard**, and **Tray Draw**).
 
-### AutoCAD LISP Tools (MK-CAD-Tools-v1.0.0.zip)
+### AutoCAD LISP Tools (`MK-CAD-Tools-v1.0.0.zip`)
 1. Download **MK-CAD-Tools-v1.0.0.zip** from [**Releases**](https://github.com/mohamedkh210/MK-Tools/releases/latest) and extract all 4 files into one folder.
-2. Add the folder to AutoCAD *Options → Files → Support File Search Path*, then run APPLOAD.
+2. Add the folder to AutoCAD *Options → Files → Support File Search Path*, then run `APPLOAD`.
 
 ---
 
