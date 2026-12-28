@@ -34,8 +34,8 @@ Modeless **3D Cable Tray Routing**, Parallel Multi-Layer, Automated Supports & O
 One-click **Room Tag Visibility, Host & Linked Architectural Auto-Tagging & Halftone Manager**:
 - Automatically unhides Room Tags (category & elements), reports the exact controlling **View Template** if locked, and respects Primary/Dependent views
 - Tags all untagged rooms across **both Host Models and Linked Architectural Models** on **Revit 2021–2026** (with accurate View Range + CropBox filtering on Revit 2021–2023 and native link-view collectors on 2024–2026)
-- Safe per-room placement with automatic orphaned-tag cleanup
-- SplitButton controls: **Room Tag Halftone**, **Halftone Existing Tags** (Plans/Sections/Elevations), **Reset Tag Halftone**, and persistent **Auto-Halftone ON/OFF** toggle
+- Architectural-priority duplicate Room Tag filtering (keeps only 1 Arch tag per Room & max 1 per MEP Space) + safe per-room placement with automatic orphaned-tag cleanup
+- SplitButton controls: **Room Tag Halftone**, **Filter Duplicate Room Tags**, **Halftone Existing Tags** (Plans/Sections/Elevations), **Reset Tag Halftone**, and persistent **Auto-Halftone ON/OFF** toggle
 
 ### 5. MK Fire Alarm CAD *(AutoCAD AutoLISP + DCL)*
 Interactive DCL-driven AutoCAD routine (`firealarm.lsp` / `firealarm.dcl`) for rapid fire alarm device placement and layout automation.
@@ -47,8 +47,8 @@ Interactive DCL-driven AutoCAD routine (`lightplan.lsp` / `lightplan.dcl`) for l
 
 ## Quick Installation
 
-### Revit Add-ins (`MK-Tools-Revit-v1.2.0.zip`)
-1. Go to [**Releases → v1.2.0**](https://github.com/mohamedkh210/MK-Tools/releases/latest) and download **MK-Tools-Revit-v1.2.0.zip**.
+### Revit Add-ins (`MK-Tools-Revit-v1.2.1.zip`)
+1. Go to [**Releases → v1.2.1**](https://github.com/mohamedkh210/MK-Tools/releases/latest) and download **MK-Tools-Revit-v1.2.1.zip**.
 2. Close Autodesk Revit, unzip the folder, and double-click **Install.bat**.
 3. Open Revit → **Add-Ins** tab → **MK Add-ins** panel (**Single Line Diagram**, **Tags Wizard**, **Tray Draw**, and **Room Tag Halftone**).
 
