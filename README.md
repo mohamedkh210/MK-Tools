@@ -7,7 +7,7 @@ A production-ready suite of **Autodesk Revit (2021–2026)** C# add-ins and **Au
 
 ---
 
-## Included Tools (5 Tools)
+## Included Tools (6 Tools)
 
 ### 1. MK Electrical SLD Generator *(Revit 2021–2026)*
 Automated **Modeless** Single Line Diagram generator drafting Consultant Upper SLD Standard views in one click:
@@ -30,20 +30,27 @@ Modeless **3D Cable Tray Routing**, Parallel Multi-Layer, Automated Supports & O
 - Multi-tier parametric trapeze supports with C-channel struts, M12 threaded rods, clamping nuts & overhead slab raycasting
 - 3-point obstacle bypass (`45°` or `90°`), wall-mounted routing, drops, auto-join, and Service Type colour coding
 
-### 4. MK Fire Alarm CAD *(AutoCAD AutoLISP + DCL)*
+### 4. MK Room Tag Halftone *(Revit 2021–2026)*
+One-click **Room Tag Visibility, Host & Linked Architectural Auto-Tagging & Halftone Manager**:
+- Automatically unhides Room Tags (category & elements), reports the exact controlling **View Template** if locked, and respects Primary/Dependent views
+- Tags all untagged rooms across **both Host Models and Linked Architectural Models** on **Revit 2021–2026** (with accurate View Range + CropBox filtering on Revit 2021–2023 and native link-view collectors on 2024–2026)
+- Safe per-room placement with automatic orphaned-tag cleanup
+- SplitButton controls: **Room Tag Halftone**, **Halftone Existing Tags** (Plans/Sections/Elevations), **Reset Tag Halftone**, and persistent **Auto-Halftone ON/OFF** toggle
+
+### 5. MK Fire Alarm CAD *(AutoCAD AutoLISP + DCL)*
 Interactive DCL-driven AutoCAD routine (`firealarm.lsp` / `firealarm.dcl`) for rapid fire alarm device placement and layout automation.
 
-### 5. MK LightPlan CAD *(AutoCAD AutoLISP + DCL)*
+### 6. MK LightPlan CAD *(AutoCAD AutoLISP + DCL)*
 Interactive DCL-driven AutoCAD routine (`lightplan.lsp` / `lightplan.dcl`) for lighting plan layout and drafting automation.
 
 ---
 
 ## Quick Installation
 
-### Revit Add-ins (`MK-Tools-Revit-v1.1.0.zip`)
-1. Go to [**Releases → v1.1.0**](https://github.com/mohamedkh210/MK-Tools/releases/latest) and download **MK-Tools-Revit-v1.1.0.zip**.
+### Revit Add-ins (`MK-Tools-Revit-v1.2.0.zip`)
+1. Go to [**Releases → v1.2.0**](https://github.com/mohamedkh210/MK-Tools/releases/latest) and download **MK-Tools-Revit-v1.2.0.zip**.
 2. Close Autodesk Revit, unzip the folder, and double-click **Install.bat**.
-3. Open Revit → **Add-Ins** tab → **MK Add-ins** panel (**Single Line Diagram**, **Tags Wizard**, and **Tray Draw**).
+3. Open Revit → **Add-Ins** tab → **MK Add-ins** panel (**Single Line Diagram**, **Tags Wizard**, **Tray Draw**, and **Room Tag Halftone**).
 
 ### AutoCAD LISP Tools (`MK-CAD-Tools-v1.0.0.zip`)
 1. Download **MK-CAD-Tools-v1.0.0.zip** from [**Releases**](https://github.com/mohamedkh210/MK-Tools/releases/latest) and extract all 4 files into one folder.
